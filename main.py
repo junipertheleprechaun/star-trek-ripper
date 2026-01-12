@@ -3,6 +3,7 @@ import numpy as np
 import subprocess
 import json
 import pytesseract
+import sys
 
 # import matplotlib.pyplot as plt
 
@@ -49,7 +50,7 @@ def extract_first_peak_of_color(
     if chapter_start is not None:
         start_time = get_chapter_start(video_path, chapter_start)
         video.set(cv2.CAP_PROP_POS_MSEC, start_time * 1000)
-        print(f"Starting from chapter {chapter_start} at {start_time}s")
+        # print(f"Starting from chapter {chapter_start} at {start_time}s")
 
     # Convert RGB to BGR and create bounds
     target_bgr = np.array([target_rgb[2], target_rgb[1], target_rgb[0]])
@@ -84,9 +85,19 @@ def extract_first_peak_of_color(
     return frames_at_peak
 
 
+def get_episode_info(title):
+    episodes: list = json.load(open("episodes.json"))
+
+    for episode in episodes:
+        if episode["title"] == title:
+            return episode
+
+    raise LookupError("no episode found")
+
+
 # Example: Extract RGB(0, 255, 0) green with ±5 tolerance
 title_card = extract_first_peak_of_color(
-    "test-episode.mkv", target_rgb=(44, 102, 233), tolerance=20, chapter_start=2
+    sys.argv[1], target_rgb=(44, 102, 233), tolerance=20, chapter_start=2
 )
 
 """
@@ -99,9 +110,19 @@ allowed_chars = list(" ',.01ABCDEFGHIJLMNOPQRSTUVWYZabcdefghijklmnopqrstuvwxyzà
 text = pytesseract.image_to_string(title_card[1])
 filtered_text = "".join(
     char for char in text.replace("\n", " ") if char in allowed_chars
-)
-print(text)
-print(filtered_text)
+).strip()
+try:
+    episode = get_episode_info(filtered_text)
+except:
+    print(f'failed to find episode info for: "{filtered_text}"')
+    quit()
+
+output_dir = f"Season {str(episode['seasonNumber'])}"
+output_file = f"Ep. {str(episode['episodeNumber']).rjust(2,'0')} - {episode['title']}"
+output_path = f"{output_dir}/{output_file}"
+
+
+print(output_path)
 
 """
 plt.plot(data)
