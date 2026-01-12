@@ -21,7 +21,10 @@
         ffmpeg-full
         (python3.withPackages (python-pkgs:
           with python-pkgs; [
-            opencv-python
+            opencv4Full
+            numpy
+            matplotlib
+            pytesseract
           ]))
         jq
       ];
