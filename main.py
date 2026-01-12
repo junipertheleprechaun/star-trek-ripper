@@ -4,6 +4,7 @@ import subprocess
 import json
 import pytesseract
 import sys
+from difflib import SequenceMatcher
 
 # import matplotlib.pyplot as plt
 
@@ -88,11 +89,15 @@ def extract_first_peak_of_color(
 def get_episode_info(title):
     episodes: list = json.load(open("episodes.json"))
 
-    for episode in episodes:
-        if episode["title"] == title:
-            return episode
+    best_match = max(
+        episodes, key=lambda e: SequenceMatcher(None, title, e["title"]).ratio()
+    )
 
-    raise LookupError("no episode found")
+    confidence_thresh = float(sys.argv[2]) if len(sys.argv) > 2 else 0.8
+    if SequenceMatcher(None, title, best_match["title"]).ratio() < confidence_thresh:
+        raise LookupError("no episode found")
+
+    return best_match
 
 
 # Example: Extract RGB(0, 255, 0) green with ±5 tolerance
