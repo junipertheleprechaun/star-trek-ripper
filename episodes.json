@@ -1,0 +1,4402 @@
+[
+  {
+    "uid": "EPMA0000000509",
+    "title": "Coming of Age",
+    "titleGerman": "Prüfungen",
+    "titleItalian": null,
+    "titleJapanese": "宇宙戦士への道",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001633",
+      "title": "TNG Season 1"
+    },
+    "seasonNumber": 1,
+    "episodeNumber": 19,
+    "productionSerialNumber": "40271-119",
+    "featureLength": false,
+    "stardateFrom": 41416.2,
+    "stardateTo": 41416.2,
+    "yearFrom": 2364,
+    "yearTo": 2364,
+    "usAirDate": "1988-03-14",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001454",
+    "title": "Firstborn",
+    "titleGerman": "Ritus des Aufsteigens",
+    "titleItalian": null,
+    "titleJapanese": "クリンゴン戦士への道",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001639",
+      "title": "TNG Season 7"
+    },
+    "seasonNumber": 7,
+    "episodeNumber": 21,
+    "productionSerialNumber": "40277-273",
+    "featureLength": false,
+    "stardateFrom": 47779.4,
+    "stardateTo": 47779.4,
+    "yearFrom": 2370,
+    "yearTo": 2370,
+    "usAirDate": "1994-04-25",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000516",
+    "title": "Conspiracy",
+    "titleGerman": "Die Verschwörung",
+    "titleItalian": null,
+    "titleJapanese": "恐るべき陰謀",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001633",
+      "title": "TNG Season 1"
+    },
+    "seasonNumber": 1,
+    "episodeNumber": 25,
+    "productionSerialNumber": "40271-125",
+    "featureLength": false,
+    "stardateFrom": 41775.5,
+    "stardateTo": 41780.2,
+    "yearFrom": 2364,
+    "yearTo": 2364,
+    "usAirDate": "1988-05-09",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001318",
+    "title": "Unnatural Selection",
+    "titleGerman": "Die jungen Greise",
+    "titleItalian": null,
+    "titleJapanese": "DNA",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001634",
+      "title": "TNG Season 2"
+    },
+    "seasonNumber": 2,
+    "episodeNumber": 7,
+    "productionSerialNumber": "40272-133",
+    "featureLength": false,
+    "stardateFrom": 42494.8,
+    "stardateTo": 42494.8,
+    "yearFrom": 2365,
+    "yearTo": 2365,
+    "usAirDate": "1989-01-30",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001330",
+    "title": "Samaritan Snare",
+    "titleGerman": "Das Herz eines Captains",
+    "titleItalian": null,
+    "titleJapanese": "愚かなる欲望",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001634",
+      "title": "TNG Season 2"
+    },
+    "seasonNumber": 2,
+    "episodeNumber": 17,
+    "productionSerialNumber": "40272-143",
+    "featureLength": false,
+    "stardateFrom": 42779.1,
+    "stardateTo": 42779.1,
+    "yearFrom": 2365,
+    "yearTo": 2365,
+    "usAirDate": "1989-05-15",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000488",
+    "title": "The Naked Now",
+    "titleGerman": "Gedankengift",
+    "titleItalian": null,
+    "titleJapanese": "未知からの誘惑",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001633",
+      "title": "TNG Season 1"
+    },
+    "seasonNumber": 1,
+    "episodeNumber": 3,
+    "productionSerialNumber": "40271-103",
+    "featureLength": false,
+    "stardateFrom": 41209.2,
+    "stardateTo": 41209.2,
+    "yearFrom": 2364,
+    "yearTo": 2364,
+    "usAirDate": "1987-10-05",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000505",
+    "title": "11001001",
+    "titleGerman": "11001001",
+    "titleItalian": null,
+    "titleJapanese": "盗まれたエンタープライズ",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001633",
+      "title": "TNG Season 1"
+    },
+    "seasonNumber": 1,
+    "episodeNumber": 15,
+    "productionSerialNumber": "40271-116",
+    "featureLength": false,
+    "stardateFrom": 41365.9,
+    "stardateTo": 41365.9,
+    "yearFrom": 2364,
+    "yearTo": 2364,
+    "usAirDate": "1988-02-01",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001384",
+    "title": "Redemption II",
+    "titleGerman": "Der Kampf um das klingonische Reich, Teil II",
+    "titleItalian": null,
+    "titleJapanese": "クリンゴン帝国の危機・後編",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 1,
+    "productionSerialNumber": "40275-201",
+    "featureLength": false,
+    "stardateFrom": 45020.4,
+    "stardateTo": 45020.4,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1991-09-23",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001352",
+    "title": "Captain's Holiday",
+    "titleGerman": "Picard macht Urlaub",
+    "titleItalian": null,
+    "titleJapanese": "大いなるホリデイ",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 19,
+    "productionSerialNumber": "40273-167",
+    "featureLength": false,
+    "stardateFrom": 43745.2,
+    "stardateTo": 43745.2,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1990-04-02",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000499",
+    "title": "The Battle",
+    "titleGerman": "Die Schlacht von Maxia",
+    "titleItalian": null,
+    "titleJapanese": "復讐のフェレンギ星人",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001633",
+      "title": "TNG Season 1"
+    },
+    "seasonNumber": 1,
+    "episodeNumber": 9,
+    "productionSerialNumber": "40271-110",
+    "featureLength": false,
+    "stardateFrom": 41723.9,
+    "stardateTo": 41723.9,
+    "yearFrom": 2364,
+    "yearTo": 2364,
+    "usAirDate": "1987-11-16",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000498",
+    "title": "Justice",
+    "titleGerman": "Das Gesetz der Edo",
+    "titleItalian": null,
+    "titleJapanese": "神からの警告",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001633",
+      "title": "TNG Season 1"
+    },
+    "seasonNumber": 1,
+    "episodeNumber": 8,
+    "productionSerialNumber": "40271-109",
+    "featureLength": false,
+    "stardateFrom": 41255.6,
+    "stardateTo": 41255.6,
+    "yearFrom": 2364,
+    "yearTo": 2364,
+    "usAirDate": "1987-11-09",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001329",
+    "title": "Q Who",
+    "titleGerman": "Zeitsprung mit Q",
+    "titleItalian": null,
+    "titleJapanese": "無限の大宇宙",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001634",
+      "title": "TNG Season 2"
+    },
+    "seasonNumber": 2,
+    "episodeNumber": 16,
+    "productionSerialNumber": "40272-142",
+    "featureLength": false,
+    "stardateFrom": 42761.3,
+    "stardateTo": 42761.3,
+    "yearFrom": 2365,
+    "yearTo": 2365,
+    "usAirDate": "1989-05-08",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001366",
+    "title": "Future Imperfect",
+    "titleGerman": "Gedächtnisverlust",
+    "titleItalian": "Futuro imperfetto",
+    "titleJapanese": "悪夢のホログラム",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 8,
+    "productionSerialNumber": "40274-182",
+    "featureLength": false,
+    "stardateFrom": 44286.5,
+    "stardateTo": 44286.5,
+    "yearFrom": 2367,
+    "yearTo": 2367,
+    "usAirDate": "1990-11-12",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000483",
+    "title": "Encounter at Farpoint",
+    "titleGerman": "Der Mächtige",
+    "titleItalian": "Incontro a Farpoint",
+    "titleJapanese": "未知への飛翔",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001633",
+      "title": "TNG Season 1"
+    },
+    "seasonNumber": 1,
+    "episodeNumber": 1,
+    "productionSerialNumber": "40271-941",
+    "featureLength": true,
+    "stardateFrom": 41153.7,
+    "stardateTo": 41153.7,
+    "yearFrom": 2364,
+    "yearTo": 2364,
+    "usAirDate": "1987-09-28",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001376",
+    "title": "The Nth Degree",
+    "titleGerman": "Die Reise ins Ungewisse",
+    "titleItalian": null,
+    "titleJapanese": "謎の頭脳改革",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 19,
+    "productionSerialNumber": "40274-193",
+    "featureLength": false,
+    "stardateFrom": 44704.2,
+    "stardateTo": 44704.2,
+    "yearFrom": 2367,
+    "yearTo": 2367,
+    "usAirDate": "1991-04-01",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001333",
+    "title": "The Emissary",
+    "titleGerman": "Klingonenbegegnung",
+    "titleItalian": "L'emissario",
+    "titleJapanese": "愛の使者",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001634",
+      "title": "TNG Season 2"
+    },
+    "seasonNumber": 2,
+    "episodeNumber": 20,
+    "productionSerialNumber": "40272-146",
+    "featureLength": false,
+    "stardateFrom": 42901.3,
+    "stardateTo": 42901.3,
+    "yearFrom": 2365,
+    "yearTo": 2365,
+    "usAirDate": "1989-06-26",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001337",
+    "title": "Evolution",
+    "titleGerman": "Die Macht der Naniten",
+    "titleItalian": null,
+    "titleJapanese": "進化の刻印",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 1,
+    "productionSerialNumber": "40273-150",
+    "featureLength": false,
+    "stardateFrom": 43125.8,
+    "stardateTo": 43125.8,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1989-09-25",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001347",
+    "title": "Deja Q",
+    "titleGerman": "Nocheinmal Q",
+    "titleItalian": "Deja Q",
+    "titleJapanese": "DE JA Q",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 13,
+    "productionSerialNumber": "40273-161",
+    "featureLength": false,
+    "stardateFrom": 43539.1,
+    "stardateTo": 43539.1,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1990-02-05",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001375",
+    "title": "Identity Crisis",
+    "titleGerman": "Der unbekannte Schatten",
+    "titleItalian": null,
+    "titleJapanese": "アイデンティティー・クライシス",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 18,
+    "productionSerialNumber": "40274-192",
+    "featureLength": false,
+    "stardateFrom": 44664.5,
+    "stardateTo": 44664.5,
+    "yearFrom": 2367,
+    "yearTo": 2367,
+    "usAirDate": "1991-03-25",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001441",
+    "title": "Dark Page",
+    "titleGerman": "Ort der Finsternis",
+    "titleItalian": "La porta chiusa",
+    "titleJapanese": "心のダーク・サイド",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001639",
+      "title": "TNG Season 7"
+    },
+    "seasonNumber": 7,
+    "episodeNumber": 7,
+    "productionSerialNumber": "40277-259",
+    "featureLength": false,
+    "stardateFrom": 47254.1,
+    "stardateTo": 47254.1,
+    "yearFrom": 2370,
+    "yearTo": 2370,
+    "usAirDate": "1993-11-01",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000100028",
+    "title": "Time's Arrow, Part II",
+    "titleGerman": "Gefahr aus dem 19. Jahrhundert, Teil II",
+    "titleItalian": null,
+    "titleJapanese": "タイム・スリップ・エイリアン・後編",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 1,
+    "productionSerialNumber": "40276-227",
+    "featureLength": false,
+    "stardateFrom": 46001.3,
+    "stardateTo": 46001.3,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1992-09-21",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001400",
+    "title": "The First Duty",
+    "titleGerman": "Ein mißglücktes Manöver",
+    "titleItalian": null,
+    "titleJapanese": "悲しみのアカデミー卒業式",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 19,
+    "productionSerialNumber": "40275-219",
+    "featureLength": false,
+    "stardateFrom": 45703.9,
+    "stardateTo": 45703.9,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1992-03-30",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001321",
+    "title": "The Measure Of A Man",
+    "titleGerman": "Wem gehört Data?",
+    "titleItalian": "La misura di un uomo",
+    "titleJapanese": "人間の条件",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001634",
+      "title": "TNG Season 2"
+    },
+    "seasonNumber": 2,
+    "episodeNumber": 9,
+    "productionSerialNumber": "40272-135",
+    "featureLength": false,
+    "stardateFrom": 42523.7,
+    "stardateTo": 42523.7,
+    "yearFrom": 2365,
+    "yearTo": 2365,
+    "usAirDate": "1989-02-13",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001362",
+    "title": "Suddenly Human",
+    "titleGerman": "Endars Sohn",
+    "titleItalian": null,
+    "titleJapanese": "宇宙孤児ジョノ",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 4,
+    "productionSerialNumber": "40274-176",
+    "featureLength": false,
+    "stardateFrom": 44143.7,
+    "stardateTo": 44143.7,
+    "yearFrom": 2367,
+    "yearTo": 2367,
+    "usAirDate": "1990-10-15",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001338",
+    "title": "The Survivors",
+    "titleGerman": "Die Überlebenden auf Rana-Vier",
+    "titleItalian": null,
+    "titleJapanese": "愛しき人の為に",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 3,
+    "productionSerialNumber": "40273-151",
+    "featureLength": false,
+    "stardateFrom": 43152.4,
+    "stardateTo": 43152.4,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1989-10-09",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001359",
+    "title": "The Best of Both Worlds, Part II",
+    "titleGerman": "Angriffsziel Erde",
+    "titleItalian": null,
+    "titleJapanese": "浮遊機械都市ボーグ・後編",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 1,
+    "productionSerialNumber": "40274-175",
+    "featureLength": false,
+    "stardateFrom": 44001.4,
+    "stardateTo": 44001.4,
+    "yearFrom": 2366,
+    "yearTo": 2367,
+    "usAirDate": "1990-09-24",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001350",
+    "title": "Sins of The Father",
+    "titleGerman": "Die Sünden des Vaters",
+    "titleItalian": null,
+    "titleJapanese": "汚名～クリンゴン戦士として～",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 17,
+    "productionSerialNumber": "40273-165",
+    "featureLength": false,
+    "stardateFrom": 43685.2,
+    "stardateTo": 43685.2,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1990-03-19",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001401",
+    "title": "Cost Of Living",
+    "titleGerman": "Hochzeit mit Hindernissen",
+    "titleItalian": "Il prezzo della vita",
+    "titleJapanese": "ラクサナの結婚",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 20,
+    "productionSerialNumber": "40275-220",
+    "featureLength": false,
+    "stardateFrom": 45733.6,
+    "stardateTo": 45733.6,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1992-04-20",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001341",
+    "title": "The Enemy",
+    "titleGerman": "Auf schmalem Grat",
+    "titleItalian": null,
+    "titleJapanese": "宿敵！ ロミュラン帝国",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 7,
+    "productionSerialNumber": "40273-155",
+    "featureLength": false,
+    "stardateFrom": 43349.2,
+    "stardateTo": 43349.2,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1989-11-06",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001431",
+    "title": "Second Chances",
+    "titleGerman": "Riker : 2 = ?",
+    "titleItalian": null,
+    "titleJapanese": "もう一人のウィリアム・ライカー",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 24,
+    "productionSerialNumber": "40276-250",
+    "featureLength": false,
+    "stardateFrom": 46915.2,
+    "stardateTo": 46915.2,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1993-05-24",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001353",
+    "title": "Tin Man",
+    "titleGerman": "Der Telepath",
+    "titleItalian": "L'uomo di latta",
+    "titleJapanese": "孤独な放浪者",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 20,
+    "productionSerialNumber": "40273-168",
+    "featureLength": false,
+    "stardateFrom": 43779.3,
+    "stardateTo": 43779.3,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1990-04-23",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000503",
+    "title": "Datalore",
+    "titleGerman": "Das Duplikat",
+    "titleItalian": "Datalore",
+    "titleJapanese": "アンドロイドの裏切り",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001633",
+      "title": "TNG Season 1"
+    },
+    "seasonNumber": 1,
+    "episodeNumber": 13,
+    "productionSerialNumber": "40271-114",
+    "featureLength": false,
+    "stardateFrom": 41242.4,
+    "stardateTo": 41242.4,
+    "yearFrom": 2364,
+    "yearTo": 2364,
+    "usAirDate": "1988-01-18",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001392",
+    "title": "Hero Worship",
+    "titleGerman": "Der einzige Überlebende",
+    "titleItalian": "Un eroe da imitare",
+    "titleJapanese": "暗黒星団の謎",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 11,
+    "productionSerialNumber": "40275-211",
+    "featureLength": false,
+    "stardateFrom": 45397.3,
+    "stardateTo": 45397.3,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1992-01-27",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000500",
+    "title": "Hide And Q",
+    "titleGerman": "Rikers Versuchung",
+    "titleItalian": null,
+    "titleJapanese": "死のゲーム・TNG",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001633",
+      "title": "TNG Season 1"
+    },
+    "seasonNumber": 1,
+    "episodeNumber": 10,
+    "productionSerialNumber": "40271-111",
+    "featureLength": false,
+    "stardateFrom": 41590.5,
+    "stardateTo": 41590.5,
+    "yearFrom": 2364,
+    "yearTo": 2364,
+    "usAirDate": "1987-11-23",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001415",
+    "title": "A Fistful of Datas",
+    "titleGerman": "Eine Handvoll Datas",
+    "titleItalian": null,
+    "titleJapanese": "ホロデッキ・イン・ザ・ウエスト",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 8,
+    "productionSerialNumber": "40276-234",
+    "featureLength": false,
+    "stardateFrom": 46271.5,
+    "stardateTo": 46271.5,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1992-11-07",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001361",
+    "title": "Brothers",
+    "titleGerman": "Die ungleichen Brüder",
+    "titleItalian": "Fratelli",
+    "titleJapanese": "永遠の絆",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 3,
+    "productionSerialNumber": "40274-177",
+    "featureLength": false,
+    "stardateFrom": 44085.7,
+    "stardateTo": 44085.7,
+    "yearFrom": 2367,
+    "yearTo": 2367,
+    "usAirDate": "1990-10-08",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001394",
+    "title": "The Masterpiece Society",
+    "titleGerman": "Das künstliche Paradies",
+    "titleItalian": null,
+    "titleJapanese": "遺伝子操作惑星",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 13,
+    "productionSerialNumber": "40275-213",
+    "featureLength": false,
+    "stardateFrom": 45470.1,
+    "stardateTo": 45470.1,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1992-02-10",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001416",
+    "title": "The Quality of Life",
+    "titleGerman": "Datas Hypothese",
+    "titleItalian": "Il sapore della vita",
+    "titleJapanese": "機械じかけの小さな生命",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 9,
+    "productionSerialNumber": "40276-235",
+    "featureLength": false,
+    "stardateFrom": 46307.2,
+    "stardateTo": 46307.2,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1992-11-14",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001432",
+    "title": "Timescape",
+    "titleGerman": "Gefangen in einem temporären Fragment",
+    "titleItalian": null,
+    "titleJapanese": "時空歪曲地帯",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 25,
+    "productionSerialNumber": "40276-251",
+    "featureLength": false,
+    "stardateFrom": 46944.2,
+    "stardateTo": 46944.2,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1993-06-14",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001446",
+    "title": "The Pegasus",
+    "titleGerman": "Das Pegasus Projekt",
+    "titleItalian": null,
+    "titleJapanese": "難破船ペガサスの秘密",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001639",
+      "title": "TNG Season 7"
+    },
+    "seasonNumber": 7,
+    "episodeNumber": 12,
+    "productionSerialNumber": "40277-264",
+    "featureLength": false,
+    "stardateFrom": 47457.1,
+    "stardateTo": 47457.1,
+    "yearFrom": 2370,
+    "yearTo": 2370,
+    "usAirDate": "1994-01-10",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001322",
+    "title": "The Dauphin",
+    "titleGerman": "Die Thronfolgerin",
+    "titleItalian": "La delfina",
+    "titleJapanese": "運命の少女サリア",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001634",
+      "title": "TNG Season 2"
+    },
+    "seasonNumber": 2,
+    "episodeNumber": 10,
+    "productionSerialNumber": "40272-136",
+    "featureLength": false,
+    "stardateFrom": 42568.8,
+    "stardateTo": 42568.8,
+    "yearFrom": 2365,
+    "yearTo": 2365,
+    "usAirDate": "1989-02-20",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001426",
+    "title": "Lessons",
+    "titleGerman": "Der Feuersturm",
+    "titleItalian": "Amore e dovere",
+    "titleJapanese": "ギャラクシー・ロマンス",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 19,
+    "productionSerialNumber": "40276-245",
+    "featureLength": false,
+    "stardateFrom": 46693.1,
+    "stardateTo": 46693.1,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1993-04-05",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001382",
+    "title": "In Theory",
+    "titleGerman": "Datas erste Liebe",
+    "titleItalian": "Programma: amore",
+    "titleJapanese": "恋のセオリー",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 25,
+    "productionSerialNumber": "40274-199",
+    "featureLength": false,
+    "stardateFrom": 44932.3,
+    "stardateTo": 44932.3,
+    "yearFrom": 2367,
+    "yearTo": 2367,
+    "usAirDate": "1991-06-03",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000502",
+    "title": "The Big Goodbye",
+    "titleGerman": "Der große Abschied",
+    "titleItalian": null,
+    "titleJapanese": "宇宙空間の名探偵",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001633",
+      "title": "TNG Season 1"
+    },
+    "seasonNumber": 1,
+    "episodeNumber": 12,
+    "productionSerialNumber": "40271-113",
+    "featureLength": false,
+    "stardateFrom": 41997.7,
+    "stardateTo": 41997.7,
+    "yearFrom": 2364,
+    "yearTo": 2364,
+    "usAirDate": "1988-01-11",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001414",
+    "title": "Rascals",
+    "titleGerman": "Erwachsene Kinder",
+    "titleItalian": "Giovani eroi",
+    "titleJapanese": "少年指揮官ジャン・リュック・ピカード",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 7,
+    "productionSerialNumber": "40276-233",
+    "featureLength": false,
+    "stardateFrom": 46235.7,
+    "stardateTo": 46235.7,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1992-11-02",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001378",
+    "title": "The Drumhead",
+    "titleGerman": "Das Standgericht",
+    "titleItalian": null,
+    "titleJapanese": "疑惑",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 21,
+    "productionSerialNumber": "40274-195",
+    "featureLength": false,
+    "stardateFrom": 44769.2,
+    "stardateTo": 44769.2,
+    "yearFrom": 2367,
+    "yearTo": 2367,
+    "usAirDate": "1991-04-29",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001367",
+    "title": "Final Mission",
+    "titleGerman": "Die letzte Mission",
+    "titleItalian": "L'ultima missione",
+    "titleJapanese": "ファイナル・ミッション～新たなる旅立ち～",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 9,
+    "productionSerialNumber": "40274-183",
+    "featureLength": false,
+    "stardateFrom": 44307.3,
+    "stardateTo": 44307.3,
+    "yearFrom": 2367,
+    "yearTo": 2367,
+    "usAirDate": "1990-11-19",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001405",
+    "title": "The Next Phase",
+    "titleGerman": "So nah und doch so fern",
+    "titleItalian": "Un'altra dimensione",
+    "titleJapanese": "転送事故の謎",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 24,
+    "productionSerialNumber": "40275-224",
+    "featureLength": false,
+    "stardateFrom": 45892.4,
+    "stardateTo": 45892.4,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1992-05-18",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001323",
+    "title": "Contagion",
+    "titleGerman": "Die Iconia Sonden",
+    "titleItalian": null,
+    "titleJapanese": "埋もれた文明",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001634",
+      "title": "TNG Season 2"
+    },
+    "seasonNumber": 2,
+    "episodeNumber": 11,
+    "productionSerialNumber": "40272-137",
+    "featureLength": false,
+    "stardateFrom": 42609.1,
+    "stardateTo": 42609.1,
+    "yearFrom": 2365,
+    "yearTo": 2365,
+    "usAirDate": "1989-03-20",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001368",
+    "title": "The Loss",
+    "titleGerman": "Das kosmische Band",
+    "titleItalian": "La perdita",
+    "titleJapanese": "失われたテレパシー",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 10,
+    "productionSerialNumber": "40274-184",
+    "featureLength": false,
+    "stardateFrom": 44356.9,
+    "stardateTo": 44356.9,
+    "yearFrom": 2367,
+    "yearTo": 2367,
+    "usAirDate": "1990-12-31",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000372",
+    "title": "Yesterday's Enterprise",
+    "titleGerman": "Die alte Enterprise",
+    "titleItalian": null,
+    "titleJapanese": "亡霊戦艦エンタープライズ“C”",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 15,
+    "productionSerialNumber": "40273-163",
+    "featureLength": false,
+    "stardateFrom": 43625.2,
+    "stardateTo": 43625.2,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1990-02-19",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000491",
+    "title": "Code of Honor",
+    "titleGerman": "Der Ehrenkodex",
+    "titleItalian": "Codice d'onore",
+    "titleJapanese": "愛なき惑星",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001633",
+      "title": "TNG Season 1"
+    },
+    "seasonNumber": 1,
+    "episodeNumber": 4,
+    "productionSerialNumber": "40271-104",
+    "featureLength": false,
+    "stardateFrom": 41235.25,
+    "stardateTo": 41235.25,
+    "yearFrom": 2364,
+    "yearTo": 2364,
+    "usAirDate": "1987-10-12",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001339",
+    "title": "Who Watches The Watchers",
+    "titleGerman": "Der Gott der Mintakaner",
+    "titleItalian": null,
+    "titleJapanese": "守護神伝説",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 4,
+    "productionSerialNumber": "40273-152",
+    "featureLength": false,
+    "stardateFrom": 43173.5,
+    "stardateTo": 43173.5,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1989-10-16",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001385",
+    "title": "Darmok",
+    "titleGerman": "Darmok",
+    "titleItalian": null,
+    "titleJapanese": "謎のタマリアン星人",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 2,
+    "productionSerialNumber": "40275-202",
+    "featureLength": false,
+    "stardateFrom": 45047.2,
+    "stardateTo": 45047.2,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1991-09-30",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000497",
+    "title": "Lonely Among Us",
+    "titleGerman": "Die geheimnisvolle Kraft",
+    "titleItalian": null,
+    "titleJapanese": "姿なき宇宙人",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001633",
+      "title": "TNG Season 1"
+    },
+    "seasonNumber": 1,
+    "episodeNumber": 7,
+    "productionSerialNumber": "40271-108",
+    "featureLength": false,
+    "stardateFrom": 41249.3,
+    "stardateTo": 41249.3,
+    "yearFrom": 2364,
+    "yearTo": 2364,
+    "usAirDate": "1987-11-02",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001425",
+    "title": "Starship Mine",
+    "titleGerman": "In der Hand von Terroristen",
+    "titleItalian": null,
+    "titleJapanese": "謎の潜入者",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 18,
+    "productionSerialNumber": "40276-244",
+    "featureLength": false,
+    "stardateFrom": 46682.4,
+    "stardateTo": 46682.4,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1993-03-29",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000064865",
+    "title": "A Matter of Perspective",
+    "titleGerman": "Riker unter Verdacht",
+    "titleItalian": null,
+    "titleJapanese": "疑惑のビーム",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 14,
+    "productionSerialNumber": "40273-162",
+    "featureLength": false,
+    "stardateFrom": 43610.4,
+    "stardateTo": 43610.4,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1990-02-12",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001395",
+    "title": "Conundrum",
+    "titleGerman": "Mission ohne Gedächtnis",
+    "titleItalian": "Amnesia",
+    "titleJapanese": "謎めいた記憶喪失",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 14,
+    "productionSerialNumber": "40275-214",
+    "featureLength": false,
+    "stardateFrom": 45494.2,
+    "stardateTo": 45494.2,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1992-02-17",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001438",
+    "title": "Gambit, Part I",
+    "titleGerman": "Der Schachzug, Teil I",
+    "titleItalian": null,
+    "titleJapanese": "謎のエイリアン部隊・前編",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001639",
+      "title": "TNG Season 7"
+    },
+    "seasonNumber": 7,
+    "episodeNumber": 4,
+    "productionSerialNumber": "40277-256",
+    "featureLength": false,
+    "stardateFrom": 47135.2,
+    "stardateTo": 47135.2,
+    "yearFrom": 2370,
+    "yearTo": 2370,
+    "usAirDate": "1993-10-11",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001343",
+    "title": "The Vengeance Factor",
+    "titleGerman": "Yuta, die Letzte ihres Clans",
+    "titleItalian": null,
+    "titleJapanese": "復讐の虜",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 9,
+    "productionSerialNumber": "40273-157",
+    "featureLength": false,
+    "stardateFrom": 43421.9,
+    "stardateTo": 43421.9,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1989-11-20",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000496",
+    "title": "Where No One Has Gone Before",
+    "titleGerman": "Der Reisende",
+    "titleItalian": "Dove nessuno è mai giunto prima",
+    "titleJapanese": "宇宙の果てから来た男",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001633",
+      "title": "TNG Season 1"
+    },
+    "seasonNumber": 1,
+    "episodeNumber": 6,
+    "productionSerialNumber": "40271-106",
+    "featureLength": false,
+    "stardateFrom": 41263.1,
+    "stardateTo": 41263.1,
+    "yearFrom": 2364,
+    "yearTo": 2364,
+    "usAirDate": "1987-10-26",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001334",
+    "title": "Peak Performance",
+    "titleGerman": "Galavorstellung",
+    "titleItalian": null,
+    "titleJapanese": "限りなき戦い",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001634",
+      "title": "TNG Season 2"
+    },
+    "seasonNumber": 2,
+    "episodeNumber": 21,
+    "productionSerialNumber": "40272-147",
+    "featureLength": false,
+    "stardateFrom": 42923.4,
+    "stardateTo": 42923.4,
+    "yearFrom": 2365,
+    "yearTo": 2365,
+    "usAirDate": "1989-07-10",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001312",
+    "title": "The Child",
+    "titleGerman": "Das Kind",
+    "titleItalian": "Il bambino",
+    "titleJapanese": "光から生まれた生命",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001634",
+      "title": "TNG Season 2"
+    },
+    "seasonNumber": 2,
+    "episodeNumber": 1,
+    "productionSerialNumber": "40272-127",
+    "featureLength": false,
+    "stardateFrom": 42073.1,
+    "stardateTo": 42073.1,
+    "yearFrom": 2365,
+    "yearTo": 2365,
+    "usAirDate": "1988-11-21",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001451",
+    "title": "Eye of the Beholder",
+    "titleGerman": "Der Fall „Utopia Planitia“",
+    "titleItalian": null,
+    "titleJapanese": "謎の幻覚テレパシー",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001639",
+      "title": "TNG Season 7"
+    },
+    "seasonNumber": 7,
+    "episodeNumber": 18,
+    "productionSerialNumber": "40277-270",
+    "featureLength": false,
+    "stardateFrom": 47622.1,
+    "stardateTo": 47622.1,
+    "yearFrom": 2370,
+    "yearTo": 2370,
+    "usAirDate": "1994-02-28",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001340",
+    "title": "Booby Trap",
+    "titleGerman": "Die Energiefalle",
+    "titleItalian": "Trappola spaziale",
+    "titleJapanese": "メンサー星人の罠",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 6,
+    "productionSerialNumber": "40273-154",
+    "featureLength": false,
+    "stardateFrom": 43205.6,
+    "stardateTo": 43205.6,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1989-10-30",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001444",
+    "title": "Inheritance",
+    "titleGerman": "Soongs Vermächtnis",
+    "titleItalian": "Una madre per Data",
+    "titleJapanese": "アンドロイドの母親",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001639",
+      "title": "TNG Season 7"
+    },
+    "seasonNumber": 7,
+    "episodeNumber": 10,
+    "productionSerialNumber": "40277-262",
+    "featureLength": false,
+    "stardateFrom": 47410.2,
+    "stardateTo": 47410.2,
+    "yearFrom": 2370,
+    "yearTo": 2370,
+    "usAirDate": "1993-11-22",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001430",
+    "title": "Rightful Heir",
+    "titleGerman": "Der rechtmäßige Erbe",
+    "titleItalian": null,
+    "titleJapanese": "クリンゴン神カーレスの復活",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 23,
+    "productionSerialNumber": "40276-249",
+    "featureLength": false,
+    "stardateFrom": 46852.2,
+    "stardateTo": 46852.2,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1993-05-17",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001326",
+    "title": "The Icarus Factor",
+    "titleGerman": "Rikers Vater",
+    "titleItalian": "Fattore Icaro",
+    "titleJapanese": "イカルス伝説",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001634",
+      "title": "TNG Season 2"
+    },
+    "seasonNumber": 2,
+    "episodeNumber": 14,
+    "productionSerialNumber": "40272-140",
+    "featureLength": false,
+    "stardateFrom": 42686.4,
+    "stardateTo": 42686.4,
+    "yearFrom": 2365,
+    "yearTo": 2365,
+    "usAirDate": "1989-04-24",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001355",
+    "title": "The Most Toys",
+    "titleGerman": "Der Sammler",
+    "titleItalian": "Il collezionista",
+    "titleJapanese": "究極のコレクション",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 22,
+    "productionSerialNumber": "40273-170",
+    "featureLength": false,
+    "stardateFrom": 43872.2,
+    "stardateTo": 43872.2,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1990-05-07",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001449",
+    "title": "Thine Own Self",
+    "titleGerman": "Radioaktiv",
+    "titleItalian": "Radioattività",
+    "titleJapanese": "記憶喪失のアンドロイド",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001639",
+      "title": "TNG Season 7"
+    },
+    "seasonNumber": 7,
+    "episodeNumber": 16,
+    "productionSerialNumber": "40277-268",
+    "featureLength": false,
+    "stardateFrom": 47611.2,
+    "stardateTo": 47611.2,
+    "yearFrom": 2370,
+    "yearTo": 2370,
+    "usAirDate": "1994-02-14",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001422",
+    "title": "Face Of The Enemy",
+    "titleGerman": "Das Gesicht des Feindes",
+    "titleItalian": null,
+    "titleJapanese": "ロミュラン帝国亡命作戦",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 14,
+    "productionSerialNumber": "40276-240",
+    "featureLength": false,
+    "stardateFrom": 46519.1,
+    "stardateTo": 46519.1,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1993-02-08",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001316",
+    "title": "The Schizoid Man",
+    "titleGerman": "Das fremde Gedächtnis",
+    "titleItalian": "L'uomo schizoide",
+    "titleJapanese": "コンピュータになった男",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001634",
+      "title": "TNG Season 2"
+    },
+    "seasonNumber": 2,
+    "episodeNumber": 6,
+    "productionSerialNumber": "40272-131",
+    "featureLength": false,
+    "stardateFrom": 42437.5,
+    "stardateTo": 42437.7,
+    "yearFrom": 2365,
+    "yearTo": 2365,
+    "usAirDate": "1989-01-23",
+    "finalScriptDate": "1988-10-10"
+  },
+  {
+    "uid": "EPMA0000001332",
+    "title": "Manhunt",
+    "titleGerman": "Andere Sterne, andere Sitten",
+    "titleItalian": "Caccia all'uomo",
+    "titleJapanese": "魅せられて",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001634",
+      "title": "TNG Season 2"
+    },
+    "seasonNumber": 2,
+    "episodeNumber": 19,
+    "productionSerialNumber": "40272-145",
+    "featureLength": false,
+    "stardateFrom": 42859.2,
+    "stardateTo": 42859.2,
+    "yearFrom": 2365,
+    "yearTo": 2365,
+    "usAirDate": "1989-06-19",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000514",
+    "title": "Skin Of Evil",
+    "titleGerman": "Die schwarze Seele",
+    "titleItalian": null,
+    "titleJapanese": "悲しみの星に消えたターシャ",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001633",
+      "title": "TNG Season 1"
+    },
+    "seasonNumber": 1,
+    "episodeNumber": 23,
+    "productionSerialNumber": "40271-122",
+    "featureLength": false,
+    "stardateFrom": 41601.3,
+    "stardateTo": 41602.1,
+    "yearFrom": 2364,
+    "yearTo": 2364,
+    "usAirDate": "1988-04-25",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001342",
+    "title": "The Price",
+    "titleGerman": "Der Barzanhandel",
+    "titleItalian": null,
+    "titleJapanese": "非情なる駆け引き",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 8,
+    "productionSerialNumber": "40273-156",
+    "featureLength": false,
+    "stardateFrom": 43385.6,
+    "stardateTo": 43385.6,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1989-11-13",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001435",
+    "title": "Descent, Part II",
+    "titleGerman": "Angriff der Borg, Teil II",
+    "titleItalian": "Il ritorno dei Borg - seconda parte",
+    "titleJapanese": "ボーグ変質の謎・後編",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001639",
+      "title": "TNG Season 7"
+    },
+    "seasonNumber": 7,
+    "episodeNumber": 1,
+    "productionSerialNumber": "40277-253",
+    "featureLength": false,
+    "stardateFrom": 47025.4,
+    "stardateTo": 47025.4,
+    "yearFrom": 2369,
+    "yearTo": 2370,
+    "usAirDate": "1993-09-20",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000501",
+    "title": "Haven",
+    "titleGerman": "Die Frau seiner Träume",
+    "titleItalian": "Haven",
+    "titleJapanese": "夢の人",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001633",
+      "title": "TNG Season 1"
+    },
+    "seasonNumber": 1,
+    "episodeNumber": 11,
+    "productionSerialNumber": "40271-105",
+    "featureLength": false,
+    "stardateFrom": 41294.5,
+    "stardateTo": 41294.5,
+    "yearFrom": 2364,
+    "yearTo": 2364,
+    "usAirDate": "1987-11-30",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001357",
+    "title": "Transfigurations",
+    "titleGerman": "Wer ist John?",
+    "titleItalian": null,
+    "titleJapanese": "輝きの中へ…",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 25,
+    "productionSerialNumber": "40273-173",
+    "featureLength": false,
+    "stardateFrom": 43957.2,
+    "stardateTo": 43957.2,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1990-06-04",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001391",
+    "title": "New Ground",
+    "titleGerman": "Die Soliton-Welle",
+    "titleItalian": null,
+    "titleJapanese": "新ワープ航法ソリトン・ウェーブ",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 10,
+    "productionSerialNumber": "40275-210",
+    "featureLength": false,
+    "stardateFrom": 45376.3,
+    "stardateTo": 45376.3,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1992-01-06",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001456",
+    "title": "Emergence",
+    "titleGerman": "Neue Intelligenz",
+    "titleItalian": null,
+    "titleJapanese": "知的生命体“エンタープライズ”",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001639",
+      "title": "TNG Season 7"
+    },
+    "seasonNumber": 7,
+    "episodeNumber": 23,
+    "productionSerialNumber": "40277-275",
+    "featureLength": false,
+    "stardateFrom": 47869.2,
+    "stardateTo": 47869.2,
+    "yearFrom": 2370,
+    "yearTo": 2370,
+    "usAirDate": "1994-05-09",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000651",
+    "title": "Tapestry",
+    "titleGerman": "Willkommen im Leben nach dem Tode",
+    "titleItalian": null,
+    "titleJapanese": "運命の分かれ道",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 15,
+    "productionSerialNumber": "40276-241",
+    "featureLength": false,
+    "stardateFrom": null,
+    "stardateTo": null,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1993-02-15",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001383",
+    "title": "Redemption",
+    "titleGerman": "Der Kampf um das klingonische Reich, Teil I",
+    "titleItalian": null,
+    "titleJapanese": "クリンゴン帝国の危機・前編",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 26,
+    "productionSerialNumber": "40274-200",
+    "featureLength": false,
+    "stardateFrom": 44995.3,
+    "stardateTo": 44995.3,
+    "yearFrom": 2367,
+    "yearTo": 2367,
+    "usAirDate": "1991-06-17",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001356",
+    "title": "Ménage à Troi",
+    "titleGerman": "Die Damen Troi",
+    "titleItalian": null,
+    "titleJapanese": "愛なき関係",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 24,
+    "productionSerialNumber": "40273-172",
+    "featureLength": false,
+    "stardateFrom": 43930.7,
+    "stardateTo": 43930.7,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1990-05-28",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001420",
+    "title": "Ship In A Bottle",
+    "titleGerman": "Das Schiff in der Flasche",
+    "titleItalian": null,
+    "titleJapanese": "甦ったモリアーティ教授",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 12,
+    "productionSerialNumber": "40276-238",
+    "featureLength": false,
+    "stardateFrom": 46424.1,
+    "stardateTo": 46424.1,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1993-01-25",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001349",
+    "title": "The Offspring",
+    "titleGerman": "Datas Nachkomme",
+    "titleItalian": "La figlia di Data",
+    "titleJapanese": "アンドロイドのめざめ",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 16,
+    "productionSerialNumber": "40273-164",
+    "featureLength": false,
+    "stardateFrom": 43657.0,
+    "stardateTo": 43657.0,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1990-03-12",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001402",
+    "title": "The Perfect Mate",
+    "titleGerman": "Eine hoffnungslose Romanze",
+    "titleItalian": "La donna perfetta",
+    "titleJapanese": "究極のパートナー",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 21,
+    "productionSerialNumber": "40275-221",
+    "featureLength": false,
+    "stardateFrom": 45761.3,
+    "stardateTo": 45766.1,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1992-04-27",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001371",
+    "title": "Clues",
+    "titleGerman": "Beweise",
+    "titleItalian": "Indizi",
+    "titleJapanese": "空白の一日",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 14,
+    "productionSerialNumber": "40274-188",
+    "featureLength": false,
+    "stardateFrom": 44502.7,
+    "stardateTo": 44502.7,
+    "yearFrom": 2367,
+    "yearTo": 2367,
+    "usAirDate": "1991-02-11",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001427",
+    "title": "The Chase",
+    "titleGerman": "Das fehlende Fragment",
+    "titleItalian": null,
+    "titleJapanese": "命のメッセージ",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 20,
+    "productionSerialNumber": "40276-246",
+    "featureLength": false,
+    "stardateFrom": 46731.5,
+    "stardateTo": 46731.5,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1993-04-26",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000127926",
+    "title": "Loud As A Whisper",
+    "titleGerman": "Der stumme Vermittler",
+    "titleItalian": "Rumoroso come un sussurro",
+    "titleJapanese": "無言の調停者",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001634",
+      "title": "TNG Season 2"
+    },
+    "seasonNumber": 2,
+    "episodeNumber": 5,
+    "productionSerialNumber": "40272-132",
+    "featureLength": false,
+    "stardateFrom": 42477.2,
+    "stardateTo": 42479.3,
+    "yearFrom": 2365,
+    "yearTo": 2365,
+    "usAirDate": "1989-01-09",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000043558",
+    "title": "The Ensigns of Command",
+    "titleGerman": "Die Macht der Paragraphen",
+    "titleItalian": null,
+    "titleJapanese": "移民の歌",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 2,
+    "productionSerialNumber": "40273-149",
+    "featureLength": false,
+    "stardateFrom": null,
+    "stardateTo": null,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1989-10-02",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001458",
+    "title": "All Good Things...",
+    "titleGerman": "Gestern, Heute, Morgen, Teil I",
+    "titleItalian": null,
+    "titleJapanese": "永遠への旅",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001639",
+      "title": "TNG Season 7"
+    },
+    "seasonNumber": 7,
+    "episodeNumber": 25,
+    "productionSerialNumber": "40277-747",
+    "featureLength": true,
+    "stardateFrom": 47988.0,
+    "stardateTo": 47988.0,
+    "yearFrom": 2370,
+    "yearTo": 2370,
+    "usAirDate": "1994-05-23",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000513",
+    "title": "Symbiosis",
+    "titleGerman": "Die Seuche",
+    "titleItalian": "Simbiosi",
+    "titleJapanese": "禁断の秘薬",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001633",
+      "title": "TNG Season 1"
+    },
+    "seasonNumber": 1,
+    "episodeNumber": 22,
+    "productionSerialNumber": "40271-123",
+    "featureLength": false,
+    "stardateFrom": null,
+    "stardateTo": null,
+    "yearFrom": 2364,
+    "yearTo": 2364,
+    "usAirDate": "1988-04-18",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001324",
+    "title": "The Royale",
+    "titleGerman": "Hotel Royale",
+    "titleItalian": "Hotel Royale",
+    "titleJapanese": "ホテル・ロイヤルの謎",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001634",
+      "title": "TNG Season 2"
+    },
+    "seasonNumber": 2,
+    "episodeNumber": 12,
+    "productionSerialNumber": "40272-138",
+    "featureLength": false,
+    "stardateFrom": 42625.4,
+    "stardateTo": 42625.4,
+    "yearFrom": 2365,
+    "yearTo": 2365,
+    "usAirDate": "1989-03-27",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001335",
+    "title": "Shades of Gray",
+    "titleGerman": "Kraft der Träume",
+    "titleItalian": "Ombre dal passato",
+    "titleJapanese": "悪夢の果てに",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001634",
+      "title": "TNG Season 2"
+    },
+    "seasonNumber": 2,
+    "episodeNumber": 22,
+    "productionSerialNumber": "40272-148",
+    "featureLength": false,
+    "stardateFrom": 42976.1,
+    "stardateTo": 42976.1,
+    "yearFrom": 2365,
+    "yearTo": 2365,
+    "usAirDate": "1989-07-17",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000512",
+    "title": "The Arsenal of Freedom",
+    "titleGerman": "Die Waffenhändler",
+    "titleItalian": null,
+    "titleJapanese": "生き返った死の宇宙商人",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001633",
+      "title": "TNG Season 1"
+    },
+    "seasonNumber": 1,
+    "episodeNumber": 21,
+    "productionSerialNumber": "40271-121",
+    "featureLength": false,
+    "stardateFrom": 41798.2,
+    "stardateTo": 41798.2,
+    "yearFrom": 2364,
+    "yearTo": 2364,
+    "usAirDate": "1988-04-11",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001365",
+    "title": "Reunion",
+    "titleGerman": "Tödliche Nachfolge",
+    "titleItalian": null,
+    "titleJapanese": "勇者の名の下に",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 7,
+    "productionSerialNumber": "40274-181",
+    "featureLength": false,
+    "stardateFrom": 44246.3,
+    "stardateTo": 44246.3,
+    "yearFrom": 2367,
+    "yearTo": 2367,
+    "usAirDate": "1990-11-05",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001187",
+    "title": "Sarek",
+    "titleGerman": "Botschafter Sarek",
+    "titleItalian": "Sarek",
+    "titleJapanese": "英雄症候群",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 23,
+    "productionSerialNumber": "40273-171",
+    "featureLength": false,
+    "stardateFrom": 43917.4,
+    "stardateTo": 43917.4,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1990-05-14",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001370",
+    "title": "Devil's Due",
+    "titleGerman": "Der Pakt mit dem Teufel",
+    "titleItalian": null,
+    "titleJapanese": "悪魔の契約",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 13,
+    "productionSerialNumber": "40274-187",
+    "featureLength": false,
+    "stardateFrom": 44474.5,
+    "stardateTo": 44474.5,
+    "yearFrom": 2367,
+    "yearTo": 2367,
+    "usAirDate": "1991-02-04",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001379",
+    "title": "Half a Life",
+    "titleGerman": "Die Auflösung",
+    "titleItalian": "Una vita a metà",
+    "titleJapanese": "決別の儀式",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 22,
+    "productionSerialNumber": "40274-196",
+    "featureLength": false,
+    "stardateFrom": 44805.3,
+    "stardateTo": 44812.6,
+    "yearFrom": 2367,
+    "yearTo": 2367,
+    "usAirDate": "1991-05-06",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001398",
+    "title": "The Outcast",
+    "titleGerman": "Verbotene Liebe",
+    "titleItalian": null,
+    "titleJapanese": "両性具有ジェナイ星人",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 17,
+    "productionSerialNumber": "40275-217",
+    "featureLength": false,
+    "stardateFrom": 45614.6,
+    "stardateTo": 45614.6,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1992-03-16",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001387",
+    "title": "Silicon Avatar",
+    "titleGerman": "Das Recht auf Leben",
+    "titleItalian": "L'entità di cristallo",
+    "titleJapanese": "殺戮の宇宙水晶体",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 4,
+    "productionSerialNumber": "40275-204",
+    "featureLength": false,
+    "stardateFrom": 45122.3,
+    "stardateTo": 45122.3,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1991-10-14",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001447",
+    "title": "Homeward",
+    "titleGerman": "Die oberste Direktive",
+    "titleItalian": null,
+    "titleJapanese": "滅びゆく惑星",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001639",
+      "title": "TNG Season 7"
+    },
+    "seasonNumber": 7,
+    "episodeNumber": 13,
+    "productionSerialNumber": "40277-265",
+    "featureLength": false,
+    "stardateFrom": 47423.9,
+    "stardateTo": 47423.9,
+    "yearFrom": 2370,
+    "yearTo": 2370,
+    "usAirDate": "1994-01-17",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001439",
+    "title": "Gambit, Part II",
+    "titleGerman": "Der Schachzug, Teil II",
+    "titleItalian": null,
+    "titleJapanese": "謎のエイリアン部隊・後編",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001639",
+      "title": "TNG Season 7"
+    },
+    "seasonNumber": 7,
+    "episodeNumber": 5,
+    "productionSerialNumber": "40277-257",
+    "featureLength": false,
+    "stardateFrom": 47160.1,
+    "stardateTo": 47160.1,
+    "yearFrom": 2370,
+    "yearTo": 2370,
+    "usAirDate": "1993-10-18",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001429",
+    "title": "Suspicions",
+    "titleGerman": "Verdächtigungen",
+    "titleItalian": "Sospetti",
+    "titleJapanese": "新亜空間テクノロジー超フェイズシールド",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 22,
+    "productionSerialNumber": "40276-248",
+    "featureLength": false,
+    "stardateFrom": 46830.1,
+    "stardateTo": 46830.1,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1993-05-10",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000085074",
+    "title": "Elementary, Dear Data",
+    "titleGerman": "Sherlock Data Holmes",
+    "titleItalian": "Elementare, caro Data",
+    "titleJapanese": "ホログラム・デッキの反逆者",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001634",
+      "title": "TNG Season 2"
+    },
+    "seasonNumber": 2,
+    "episodeNumber": 3,
+    "productionSerialNumber": "40272-129",
+    "featureLength": false,
+    "stardateFrom": 42286.3,
+    "stardateTo": 42286.3,
+    "yearFrom": 2365,
+    "yearTo": 2365,
+    "usAirDate": "1988-12-05",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001436",
+    "title": "Liaisons",
+    "titleGerman": "Indiskretionen",
+    "titleItalian": "Diplomazia spaziale",
+    "titleJapanese": "イヤール星の使者",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001639",
+      "title": "TNG Season 7"
+    },
+    "seasonNumber": 7,
+    "episodeNumber": 2,
+    "productionSerialNumber": "40277-254",
+    "featureLength": false,
+    "stardateFrom": null,
+    "stardateTo": null,
+    "yearFrom": 2370,
+    "yearTo": 2370,
+    "usAirDate": "1993-09-27",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001381",
+    "title": "The Mind's Eye",
+    "titleGerman": "Verräterische Signale",
+    "titleItalian": null,
+    "titleJapanese": "裏切りの序曲",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 24,
+    "productionSerialNumber": "40274-198",
+    "featureLength": false,
+    "stardateFrom": 44885.5,
+    "stardateTo": 44885.5,
+    "yearFrom": 2367,
+    "yearTo": 2367,
+    "usAirDate": "1991-05-27",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001413",
+    "title": "True Q",
+    "titleGerman": "Eine echte \"Q\"",
+    "titleItalian": "Una vera Q",
+    "titleJapanese": "TRUE Q",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 6,
+    "productionSerialNumber": "40276-232",
+    "featureLength": false,
+    "stardateFrom": 46192.3,
+    "stardateTo": 46192.3,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1992-10-26",
+    "finalScriptDate": "1992-08-26"
+  },
+  {
+    "uid": "EPMA0000001407",
+    "title": "Time's Arrow",
+    "titleGerman": "Gefahr aus dem 19. Jahrhundert, Teil I",
+    "titleItalian": null,
+    "titleJapanese": "タイム・スリップ・エイリアン・前編",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 26,
+    "productionSerialNumber": "40275-226",
+    "featureLength": false,
+    "stardateFrom": 45959.1,
+    "stardateTo": 45959.1,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1992-06-15",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001351",
+    "title": "Allegiance",
+    "titleGerman": "Versuchskaninchen",
+    "titleItalian": null,
+    "titleJapanese": "姿なき誘拐犯",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 18,
+    "productionSerialNumber": "40273-166",
+    "featureLength": false,
+    "stardateFrom": 43714.1,
+    "stardateTo": 43714.1,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1990-03-26",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001399",
+    "title": "Cause And Effect",
+    "titleGerman": "Déjà Vu",
+    "titleItalian": null,
+    "titleJapanese": "恐怖の宇宙時間連続体",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 18,
+    "productionSerialNumber": "40275-218",
+    "featureLength": false,
+    "stardateFrom": 45652.1,
+    "stardateTo": 45652.1,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1992-03-23",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001424",
+    "title": "Birthright, Part II",
+    "titleGerman": "Der Moment der Erkenntnis, Teil II",
+    "titleItalian": null,
+    "titleJapanese": "バースライト・後編",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 17,
+    "productionSerialNumber": "40276-243",
+    "featureLength": false,
+    "stardateFrom": 46579.2,
+    "stardateTo": 46579.2,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1993-03-01",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001389",
+    "title": "The Game",
+    "titleGerman": "Gefährliche Spielsucht",
+    "titleItalian": null,
+    "titleJapanese": "エイリアン・ゲーム",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 6,
+    "productionSerialNumber": "40275-206",
+    "featureLength": false,
+    "stardateFrom": 45208.2,
+    "stardateTo": 45208.2,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1991-10-28",
+    "finalScriptDate": "1991-08-23"
+  },
+  {
+    "uid": "EPMA0000001345",
+    "title": "The Hunted",
+    "titleGerman": "Die Verfemten",
+    "titleItalian": null,
+    "titleJapanese": "恐怖の人間兵器",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 11,
+    "productionSerialNumber": "40273-159",
+    "featureLength": false,
+    "stardateFrom": 43489.2,
+    "stardateTo": 43489.2,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1990-01-08",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001388",
+    "title": "Disaster",
+    "titleGerman": "Katastrophe auf der Enterprise",
+    "titleItalian": null,
+    "titleJapanese": "エンタープライズ・パニック",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 5,
+    "productionSerialNumber": "40275-205",
+    "featureLength": false,
+    "stardateFrom": 45156.1,
+    "stardateTo": 45156.1,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1991-10-21",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001360",
+    "title": "Family",
+    "titleGerman": "Familienbegegnung",
+    "titleItalian": null,
+    "titleJapanese": "戦士の休息",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 2,
+    "productionSerialNumber": "40274-178",
+    "featureLength": false,
+    "stardateFrom": 44012.3,
+    "stardateTo": 44012.3,
+    "yearFrom": 2367,
+    "yearTo": 2367,
+    "usAirDate": "1990-10-01",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001443",
+    "title": "Force of Nature",
+    "titleGerman": "Die Raumkatastrophe",
+    "titleItalian": null,
+    "titleJapanese": "危険なワープ・エネルギー",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001639",
+      "title": "TNG Season 7"
+    },
+    "seasonNumber": 7,
+    "episodeNumber": 9,
+    "productionSerialNumber": "40277-261",
+    "featureLength": false,
+    "stardateFrom": 47310.2,
+    "stardateTo": 47310.2,
+    "yearFrom": 2370,
+    "yearTo": 2370,
+    "usAirDate": "1993-11-15",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000019791",
+    "title": "Unification I",
+    "titleGerman": "Wiedervereinigung? Teil I",
+    "titleItalian": null,
+    "titleJapanese": "潜入!ロミュラン帝国・前編～ミスター・スポックの失踪～",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 7,
+    "productionSerialNumber": "40275-208",
+    "featureLength": false,
+    "stardateFrom": 45233.1,
+    "stardateTo": 45233.1,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1991-11-04",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001369",
+    "title": "Data's Day",
+    "titleGerman": "Datas Tag",
+    "titleItalian": "Una giornata di Data",
+    "titleJapanese": "ヒューマン・アンドロイド・データ",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 11,
+    "productionSerialNumber": "40274-185",
+    "featureLength": false,
+    "stardateFrom": 44390.1,
+    "stardateTo": 44390.1,
+    "yearFrom": 2367,
+    "yearTo": 2367,
+    "usAirDate": "1991-01-07",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000507",
+    "title": "When The Bough Breaks",
+    "titleGerman": "Die Sorge der Aldeaner",
+    "titleItalian": null,
+    "titleJapanese": "死に急ぐ惑星アルデア",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001633",
+      "title": "TNG Season 1"
+    },
+    "seasonNumber": 1,
+    "episodeNumber": 17,
+    "productionSerialNumber": "40271-118",
+    "featureLength": false,
+    "stardateFrom": 41509.1,
+    "stardateTo": 41509.1,
+    "yearFrom": 2364,
+    "yearTo": 2364,
+    "usAirDate": "1988-02-15",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001440",
+    "title": "Phantasms",
+    "titleGerman": "Traumanalyse",
+    "titleItalian": "Programma: sogno",
+    "titleJapanese": "戦慄のドリーム・プログラム",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001639",
+      "title": "TNG Season 7"
+    },
+    "seasonNumber": 7,
+    "episodeNumber": 6,
+    "productionSerialNumber": "40277-258",
+    "featureLength": false,
+    "stardateFrom": 47225.7,
+    "stardateTo": 47225.7,
+    "yearFrom": 2370,
+    "yearTo": 2370,
+    "usAirDate": "1993-10-25",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000508",
+    "title": "Home Soil",
+    "titleGerman": "Ein Planet wehrt sich",
+    "titleItalian": null,
+    "titleJapanese": "神に似た人々",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001633",
+      "title": "TNG Season 1"
+    },
+    "seasonNumber": 1,
+    "episodeNumber": 18,
+    "productionSerialNumber": "40271-117",
+    "featureLength": false,
+    "stardateFrom": 41463.9,
+    "stardateTo": 41463.9,
+    "yearFrom": 2364,
+    "yearTo": 2364,
+    "usAirDate": "1988-02-22",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001455",
+    "title": "Bloodlines",
+    "titleGerman": "Boks Vergeltung",
+    "titleItalian": null,
+    "titleJapanese": "怨讐の彼方に",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001639",
+      "title": "TNG Season 7"
+    },
+    "seasonNumber": 7,
+    "episodeNumber": 22,
+    "productionSerialNumber": "40277-274",
+    "featureLength": false,
+    "stardateFrom": 47829.1,
+    "stardateTo": 47829.1,
+    "yearFrom": 2370,
+    "yearTo": 2370,
+    "usAirDate": "1994-05-02",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001299",
+    "title": "Lower Decks",
+    "titleGerman": "Beförderung",
+    "titleItalian": null,
+    "titleJapanese": "若き勇者達",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001639",
+      "title": "TNG Season 7"
+    },
+    "seasonNumber": 7,
+    "episodeNumber": 15,
+    "productionSerialNumber": "40277-267",
+    "featureLength": false,
+    "stardateFrom": 47566.7,
+    "stardateTo": 47566.7,
+    "yearFrom": 2370,
+    "yearTo": 2370,
+    "usAirDate": "1994-02-07",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001386",
+    "title": "Ensign Ro",
+    "titleGerman": "Fähnrich Ro",
+    "titleItalian": null,
+    "titleJapanese": "流浪のベイジョー星人",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 3,
+    "productionSerialNumber": "40275-203",
+    "featureLength": false,
+    "stardateFrom": 45076.3,
+    "stardateTo": 45076.3,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1991-10-07",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001354",
+    "title": "Hollow Pursuits",
+    "titleGerman": "Der schüchterne Reginald",
+    "titleItalian": null,
+    "titleJapanese": "倒錯のホログラム・デッキ",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 21,
+    "productionSerialNumber": "40273-169",
+    "featureLength": false,
+    "stardateFrom": 43807.4,
+    "stardateTo": 43807.4,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1990-04-30",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001457",
+    "title": "Preemptive Strike",
+    "titleGerman": "Die Rückkehr von Ro Laren",
+    "titleItalian": "Il tenente Ro",
+    "titleJapanese": "惑星連邦“ゲリラ部隊”",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001639",
+      "title": "TNG Season 7"
+    },
+    "seasonNumber": 7,
+    "episodeNumber": 24,
+    "productionSerialNumber": "40277-276",
+    "featureLength": false,
+    "stardateFrom": 47941.7,
+    "stardateTo": 47941.7,
+    "yearFrom": 2370,
+    "yearTo": 2370,
+    "usAirDate": "1994-05-16",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001417",
+    "title": "Chain Of Command, Part I",
+    "titleGerman": "Geheime Mission auf Celtris Drei, Teil I",
+    "titleItalian": "Il peso del comando - prima parte",
+    "titleJapanese": "戦闘種族カーデシア星人・前編",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 10,
+    "productionSerialNumber": "40276-236",
+    "featureLength": false,
+    "stardateFrom": 46357.4,
+    "stardateTo": 46357.4,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1992-12-14",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000506",
+    "title": "Too Short A Season",
+    "titleGerman": "Die Entscheidung des Admirals",
+    "titleItalian": null,
+    "titleJapanese": "大いなる償い",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001633",
+      "title": "TNG Season 1"
+    },
+    "seasonNumber": 1,
+    "episodeNumber": 16,
+    "productionSerialNumber": "40271-112",
+    "featureLength": false,
+    "stardateFrom": 41309.5,
+    "stardateTo": 41309.5,
+    "yearFrom": 2364,
+    "yearTo": 2364,
+    "usAirDate": "1988-02-08",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001328",
+    "title": "Pen Pals",
+    "titleGerman": "Brieffreunde",
+    "titleItalian": "Amici per la pelle",
+    "titleJapanese": "未知なるメッセージ",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001634",
+      "title": "TNG Season 2"
+    },
+    "seasonNumber": 2,
+    "episodeNumber": 15,
+    "productionSerialNumber": "40272-141",
+    "featureLength": false,
+    "stardateFrom": 42695.3,
+    "stardateTo": 42695.3,
+    "yearFrom": 2365,
+    "yearTo": 2365,
+    "usAirDate": "1989-05-01",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001390",
+    "title": "A Matter Of Time",
+    "titleGerman": "Der zeitreisende Historiker",
+    "titleItalian": "Uno strano visitatore",
+    "titleJapanese": "26世紀のタイム・トラベラー",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 9,
+    "productionSerialNumber": "40275-209",
+    "featureLength": false,
+    "stardateFrom": 45349.1,
+    "stardateTo": 45349.1,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1991-11-18",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001374",
+    "title": "Night Terrors",
+    "titleGerman": "Augen in der Dunkelheit",
+    "titleItalian": "Terrori notturni",
+    "titleJapanese": "謎めいた狂気",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 17,
+    "productionSerialNumber": "40274-191",
+    "featureLength": false,
+    "stardateFrom": 44631.2,
+    "stardateTo": 44631.2,
+    "yearFrom": 2367,
+    "yearTo": 2367,
+    "usAirDate": "1991-03-18",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001373",
+    "title": "Galaxy's Child",
+    "titleGerman": "Die Begegnung im Weltraum",
+    "titleItalian": null,
+    "titleJapanese": "ギャラクシー・チャイルド",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 16,
+    "productionSerialNumber": "40274-190",
+    "featureLength": false,
+    "stardateFrom": 44614.6,
+    "stardateTo": 44614.6,
+    "yearFrom": 2367,
+    "yearTo": 2367,
+    "usAirDate": "1991-03-11",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001397",
+    "title": "Ethics",
+    "titleGerman": "Die Operation",
+    "titleItalian": null,
+    "titleJapanese": "神経医療エキスパート ドクター・ラッセル",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 16,
+    "productionSerialNumber": "40275-216",
+    "featureLength": false,
+    "stardateFrom": 45587.3,
+    "stardateTo": 45587.3,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1992-03-02",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001403",
+    "title": "Imaginary Friend",
+    "titleGerman": "Die imaginäre Freundin",
+    "titleItalian": "Un'amica immaginaria",
+    "titleJapanese": "イマジナリィ・フレンド",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 22,
+    "productionSerialNumber": "40275-222",
+    "featureLength": false,
+    "stardateFrom": 45852.1,
+    "stardateTo": 45852.1,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1992-05-04",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001419",
+    "title": "Chain Of Command, Part II",
+    "titleGerman": "Geheime Mission auf Celtris Drei, Teil II",
+    "titleItalian": "Il peso del comando - seconda parte",
+    "titleJapanese": "戦闘種族カーデシア星人・後編",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 11,
+    "productionSerialNumber": "40276-237",
+    "featureLength": false,
+    "stardateFrom": 46360.8,
+    "stardateTo": 46360.8,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1992-12-21",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000397",
+    "title": "The Bonding",
+    "titleGerman": "Mutterliebe",
+    "titleItalian": null,
+    "titleJapanese": "悲しみの幻影",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 5,
+    "productionSerialNumber": "40273-153",
+    "featureLength": false,
+    "stardateFrom": 43198.7,
+    "stardateTo": 43198.7,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1989-10-23",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000057417",
+    "title": "Genesis",
+    "titleGerman": "Genesis",
+    "titleItalian": null,
+    "titleJapanese": "恐怖のイントロン・ウィルス",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001639",
+      "title": "TNG Season 7"
+    },
+    "seasonNumber": 7,
+    "episodeNumber": 19,
+    "productionSerialNumber": "40277-271",
+    "featureLength": false,
+    "stardateFrom": 47653.2,
+    "stardateTo": 47653.2,
+    "yearFrom": 2370,
+    "yearTo": 2370,
+    "usAirDate": "1994-03-21",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001421",
+    "title": "Aquiel",
+    "titleGerman": "Aquiel",
+    "titleItalian": null,
+    "titleJapanese": "謎の蒸発事件",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 13,
+    "productionSerialNumber": "40276-239",
+    "featureLength": false,
+    "stardateFrom": 46461.3,
+    "stardateTo": 46461.3,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1993-02-01",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000504",
+    "title": "Angel One",
+    "titleGerman": "Planet Angel One",
+    "titleItalian": null,
+    "titleJapanese": "奪われた女神達の惑星",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001633",
+      "title": "TNG Season 1"
+    },
+    "seasonNumber": 1,
+    "episodeNumber": 14,
+    "productionSerialNumber": "40271-115",
+    "featureLength": false,
+    "stardateFrom": 41636.9,
+    "stardateTo": 41636.9,
+    "yearFrom": 2364,
+    "yearTo": 2364,
+    "usAirDate": "1988-01-25",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001433",
+    "title": "Descent",
+    "titleGerman": "Angriff der Borg, Teil I",
+    "titleItalian": null,
+    "titleJapanese": "ボーグ変質の謎・前編",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 26,
+    "productionSerialNumber": "40276-252",
+    "featureLength": false,
+    "stardateFrom": 46982.1,
+    "stardateTo": 46982.1,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1993-06-21",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001409",
+    "title": "Realm Of Fear",
+    "titleGerman": "Todesangst beim Beamen",
+    "titleItalian": null,
+    "titleJapanese": "プラズマ放電の謎",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 2,
+    "productionSerialNumber": "40276-228",
+    "featureLength": false,
+    "stardateFrom": 46041.1,
+    "stardateTo": 46041.1,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1992-09-28",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001453",
+    "title": "Journey's End",
+    "titleGerman": "Am Ende der Reise",
+    "titleItalian": "La fine del viaggio",
+    "titleJapanese": "新たなる旅路",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001639",
+      "title": "TNG Season 7"
+    },
+    "seasonNumber": 7,
+    "episodeNumber": 20,
+    "productionSerialNumber": "40277-272",
+    "featureLength": false,
+    "stardateFrom": 47751.2,
+    "stardateTo": 47751.2,
+    "yearFrom": 2370,
+    "yearTo": 2370,
+    "usAirDate": "1994-03-28",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001344",
+    "title": "The Defector",
+    "titleGerman": "Der Überläufer",
+    "titleItalian": null,
+    "titleJapanese": "亡命者",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 10,
+    "productionSerialNumber": "40273-158",
+    "featureLength": false,
+    "stardateFrom": 43462.5,
+    "stardateTo": 43462.5,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1990-01-01",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001423",
+    "title": "Birthright, Part I",
+    "titleGerman": "Der Moment der Erkenntnis, Teil I",
+    "titleItalian": "La voce del sangue - prima parte",
+    "titleJapanese": "バースライト・前編",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 16,
+    "productionSerialNumber": "40276-242",
+    "featureLength": false,
+    "stardateFrom": 46578.4,
+    "stardateTo": 46578.4,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1993-02-22",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001410",
+    "title": "Man Of The People",
+    "titleGerman": "Der unmoralische Friedensvermittler",
+    "titleItalian": null,
+    "titleJapanese": "生命リンクテレパシー",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 3,
+    "productionSerialNumber": "40276-229",
+    "featureLength": false,
+    "stardateFrom": 46071.6,
+    "stardateTo": 46071.6,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1992-10-05",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000398",
+    "title": "The Best of Both Worlds",
+    "titleGerman": "In den Händen der Borg",
+    "titleItalian": null,
+    "titleJapanese": "浮遊機械都市ボーグ・前編",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 26,
+    "productionSerialNumber": "40273-174",
+    "featureLength": false,
+    "stardateFrom": 43989.1,
+    "stardateTo": 43989.1,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1990-06-18",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001428",
+    "title": "Frame of Mind",
+    "titleGerman": "Phantasie oder Wahrheit",
+    "titleItalian": "Schegge di realtà",
+    "titleJapanese": "呪われた妄想",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 21,
+    "productionSerialNumber": "40276-247",
+    "featureLength": false,
+    "stardateFrom": 46778.1,
+    "stardateTo": 46778.1,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1993-05-03",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001363",
+    "title": "Remember Me",
+    "titleGerman": "Das Experiment",
+    "titleItalian": null,
+    "titleJapanese": "恐怖のワープ・バブル",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 5,
+    "productionSerialNumber": "40274-179",
+    "featureLength": false,
+    "stardateFrom": 44161.2,
+    "stardateTo": 44161.2,
+    "yearFrom": 2367,
+    "yearTo": 2367,
+    "usAirDate": "1990-10-22",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000515",
+    "title": "We'll Always Have Paris",
+    "titleGerman": "Begegnung mit der Vergangenheit",
+    "titleItalian": null,
+    "titleJapanese": "時のはざまに",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001633",
+      "title": "TNG Season 1"
+    },
+    "seasonNumber": 1,
+    "episodeNumber": 24,
+    "productionSerialNumber": "40271-124",
+    "featureLength": false,
+    "stardateFrom": 41697.9,
+    "stardateTo": 41697.9,
+    "yearFrom": 2364,
+    "yearTo": 2364,
+    "usAirDate": "1988-05-02",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001364",
+    "title": "Legacy",
+    "titleGerman": "Die Rettungsoperation",
+    "titleItalian": "Sorelle",
+    "titleJapanese": "革命戦士イシャーラ・ヤー",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 6,
+    "productionSerialNumber": "40274-180",
+    "featureLength": false,
+    "stardateFrom": 44215.2,
+    "stardateTo": 44215.2,
+    "yearFrom": 2367,
+    "yearTo": 2367,
+    "usAirDate": "1990-10-29",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001325",
+    "title": "Time Squared",
+    "titleGerman": "Die Zukunft schweigt",
+    "titleItalian": null,
+    "titleJapanese": "戦慄の未来",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001634",
+      "title": "TNG Season 2"
+    },
+    "seasonNumber": 2,
+    "episodeNumber": 13,
+    "productionSerialNumber": "40272-139",
+    "featureLength": false,
+    "stardateFrom": 42679.2,
+    "stardateTo": 42679.2,
+    "yearFrom": 2365,
+    "yearTo": 2365,
+    "usAirDate": "1989-04-03",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001450",
+    "title": "Masks",
+    "titleGerman": "Der Komet",
+    "titleItalian": "Maschere",
+    "titleJapanese": "多重人格アンドロイド",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001639",
+      "title": "TNG Season 7"
+    },
+    "seasonNumber": 7,
+    "episodeNumber": 17,
+    "productionSerialNumber": "40277-269",
+    "featureLength": false,
+    "stardateFrom": 47615.2,
+    "stardateTo": 47615.2,
+    "yearFrom": 2370,
+    "yearTo": 2370,
+    "usAirDate": "1994-02-21",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001380",
+    "title": "The Host",
+    "titleGerman": "Odan, der Sonderbotschafter",
+    "titleItalian": "L'ospite",
+    "titleJapanese": "愛の化身オダン",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 23,
+    "productionSerialNumber": "40274-197",
+    "featureLength": false,
+    "stardateFrom": 44821.3,
+    "stardateTo": 44824.4,
+    "yearFrom": 2367,
+    "yearTo": 2367,
+    "usAirDate": "1991-05-13",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001393",
+    "title": "Violations",
+    "titleGerman": "Geistige Gewalt",
+    "titleItalian": null,
+    "titleJapanese": "記憶侵入者ユリア星人",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 12,
+    "productionSerialNumber": "40275-212",
+    "featureLength": false,
+    "stardateFrom": 45429.3,
+    "stardateTo": 45429.3,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1992-02-03",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001377",
+    "title": "Qpid",
+    "titleGerman": "Gefangen in der Vergangenheit",
+    "titleItalian": "Q-Pido",
+    "titleJapanese": "QPID",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 20,
+    "productionSerialNumber": "40274-194",
+    "featureLength": false,
+    "stardateFrom": 44741.9,
+    "stardateTo": 44741.9,
+    "yearFrom": 2367,
+    "yearTo": 2367,
+    "usAirDate": "1991-04-22",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001396",
+    "title": "Power Play",
+    "titleGerman": "Ungebetene Gäste",
+    "titleItalian": "Gioco di potere",
+    "titleJapanese": "亡霊反逆者",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 15,
+    "productionSerialNumber": "40275-215",
+    "featureLength": false,
+    "stardateFrom": 45571.2,
+    "stardateTo": 45571.2,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1992-02-24",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000652",
+    "title": "The Wounded",
+    "titleGerman": "Der Rachefeldzug",
+    "titleItalian": null,
+    "titleJapanese": "不実なる平和",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 12,
+    "productionSerialNumber": "40274-186",
+    "featureLength": false,
+    "stardateFrom": 44429.6,
+    "stardateTo": 44429.6,
+    "yearFrom": 2367,
+    "yearTo": 2367,
+    "usAirDate": "1991-01-28",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001412",
+    "title": "Schisms",
+    "titleGerman": "In den Subraum entführt",
+    "titleItalian": null,
+    "titleJapanese": "謎の第3次亜空間",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 5,
+    "productionSerialNumber": "40276-231",
+    "featureLength": false,
+    "stardateFrom": 46154.2,
+    "stardateTo": 46154.2,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1992-10-19",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001331",
+    "title": "Up The Long Ladder",
+    "titleGerman": "Der Planet der Klone",
+    "titleItalian": null,
+    "titleJapanese": "新たなる息吹",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001634",
+      "title": "TNG Season 2"
+    },
+    "seasonNumber": 2,
+    "episodeNumber": 18,
+    "productionSerialNumber": "40272-144",
+    "featureLength": false,
+    "stardateFrom": 42823.2,
+    "stardateTo": 42823.2,
+    "yearFrom": 2365,
+    "yearTo": 2365,
+    "usAirDate": "1989-05-22",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001404",
+    "title": "I Borg",
+    "titleGerman": "Ich bin Hugh",
+    "titleItalian": null,
+    "titleJapanese": "ボーグ\"ナンバー・スリー\"",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 23,
+    "productionSerialNumber": "40275-223",
+    "featureLength": false,
+    "stardateFrom": 45854.2,
+    "stardateTo": 45854.2,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1992-05-11",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001320",
+    "title": "A Matter Of Honor",
+    "titleGerman": "Der Austauschoffizier",
+    "titleItalian": null,
+    "titleJapanese": "錯綜した美学",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001634",
+      "title": "TNG Season 2"
+    },
+    "seasonNumber": 2,
+    "episodeNumber": 8,
+    "productionSerialNumber": "40272-134",
+    "featureLength": false,
+    "stardateFrom": 42506.5,
+    "stardateTo": 42506.5,
+    "yearFrom": 2365,
+    "yearTo": 2365,
+    "usAirDate": "1989-02-06",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001406",
+    "title": "The Inner Light",
+    "titleGerman": "Das zweite Leben",
+    "titleItalian": null,
+    "titleJapanese": "超時空惑星カターン",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 25,
+    "productionSerialNumber": "40275-225",
+    "featureLength": false,
+    "stardateFrom": 45944.1,
+    "stardateTo": 45944.1,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1992-06-01",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000495",
+    "title": "The Last Outpost",
+    "titleGerman": "Der Wächter",
+    "titleItalian": null,
+    "titleJapanese": "謎の宇宙生命体",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001633",
+      "title": "TNG Season 1"
+    },
+    "seasonNumber": 1,
+    "episodeNumber": 5,
+    "productionSerialNumber": "40271-107",
+    "featureLength": false,
+    "stardateFrom": 41386.4,
+    "stardateTo": 41386.4,
+    "yearFrom": 2364,
+    "yearTo": 2364,
+    "usAirDate": "1987-10-19",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000048073",
+    "title": "Sub Rosa",
+    "titleGerman": "Ronin",
+    "titleItalian": null,
+    "titleJapanese": "愛の亡霊",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001639",
+      "title": "TNG Season 7"
+    },
+    "seasonNumber": 7,
+    "episodeNumber": 14,
+    "productionSerialNumber": "40277-266",
+    "featureLength": false,
+    "stardateFrom": null,
+    "stardateTo": null,
+    "yearFrom": 2370,
+    "yearTo": 2370,
+    "usAirDate": "1994-01-31",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001346",
+    "title": "The High Ground",
+    "titleGerman": "Terror auf Rutia-Vier",
+    "titleItalian": null,
+    "titleJapanese": "異次元テロリスト",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001635",
+      "title": "TNG Season 3"
+    },
+    "seasonNumber": 3,
+    "episodeNumber": 12,
+    "productionSerialNumber": "40273-160",
+    "featureLength": false,
+    "stardateFrom": 43510.7,
+    "stardateTo": 43510.7,
+    "yearFrom": 2366,
+    "yearTo": 2366,
+    "usAirDate": "1990-01-29",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001442",
+    "title": "Attached",
+    "titleGerman": "Kontakte",
+    "titleItalian": null,
+    "titleJapanese": "混迷の惑星ケスプリット",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001639",
+      "title": "TNG Season 7"
+    },
+    "seasonNumber": 7,
+    "episodeNumber": 8,
+    "productionSerialNumber": "40277-260",
+    "featureLength": false,
+    "stardateFrom": 47304.2,
+    "stardateTo": 47304.2,
+    "yearFrom": 2370,
+    "yearTo": 2370,
+    "usAirDate": "1993-11-08",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000510",
+    "title": "Heart of Glory",
+    "titleGerman": "Worfs Brüder",
+    "titleItalian": null,
+    "titleJapanese": "さまよえるクリンゴン戦士",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001633",
+      "title": "TNG Season 1"
+    },
+    "seasonNumber": 1,
+    "episodeNumber": 20,
+    "productionSerialNumber": "40271-120",
+    "featureLength": false,
+    "stardateFrom": 41503.7,
+    "stardateTo": 41503.7,
+    "yearFrom": 2364,
+    "yearTo": 2364,
+    "usAirDate": "1988-03-21",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000000517",
+    "title": "The Neutral Zone",
+    "titleGerman": "Die neutrale Zone",
+    "titleItalian": null,
+    "titleJapanese": "突然の訪問者",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001633",
+      "title": "TNG Season 1"
+    },
+    "seasonNumber": 1,
+    "episodeNumber": 26,
+    "productionSerialNumber": "40271-126",
+    "featureLength": false,
+    "stardateFrom": 41986.0,
+    "stardateTo": 41986.0,
+    "yearFrom": 2364,
+    "yearTo": 2364,
+    "usAirDate": "1988-05-16",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001315",
+    "title": "The Outrageous Okona",
+    "titleGerman": "Der unmögliche Captain Okona",
+    "titleItalian": "Okona l'immorale",
+    "titleJapanese": "無法者オコーナ",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001634",
+      "title": "TNG Season 2"
+    },
+    "seasonNumber": 2,
+    "episodeNumber": 4,
+    "productionSerialNumber": "40272-130",
+    "featureLength": false,
+    "stardateFrom": 42402.7,
+    "stardateTo": 42402.7,
+    "yearFrom": 2365,
+    "yearTo": 2365,
+    "usAirDate": "1988-12-12",
+    "finalScriptDate": "1988-10-04"
+  },
+  {
+    "uid": "EPMA0000001313",
+    "title": "Where Silence Has Lease",
+    "titleGerman": "Illusion oder Wirklichkeit?",
+    "titleItalian": null,
+    "titleJapanese": "闇の住人",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001634",
+      "title": "TNG Season 2"
+    },
+    "seasonNumber": 2,
+    "episodeNumber": 2,
+    "productionSerialNumber": "40272-128",
+    "featureLength": false,
+    "stardateFrom": 42193.6,
+    "stardateTo": 42193.6,
+    "yearFrom": 2365,
+    "yearTo": 2365,
+    "usAirDate": "1988-11-28",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001372",
+    "title": "First Contact",
+    "titleGerman": "Erster Kontakt",
+    "titleItalian": null,
+    "titleJapanese": "ファースト・コンタクト",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001636",
+      "title": "TNG Season 4"
+    },
+    "seasonNumber": 4,
+    "episodeNumber": 15,
+    "productionSerialNumber": "40274-189",
+    "featureLength": false,
+    "stardateFrom": null,
+    "stardateTo": null,
+    "yearFrom": 2367,
+    "yearTo": 2367,
+    "usAirDate": "1991-02-18",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000019792",
+    "title": "Unification II",
+    "titleGerman": "Wiedervereinigung? Teil II",
+    "titleItalian": null,
+    "titleJapanese": "潜入!ロミュラン帝国・後編～ミスター・スポックとの再会～",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001637",
+      "title": "TNG Season 5"
+    },
+    "seasonNumber": 5,
+    "episodeNumber": 8,
+    "productionSerialNumber": "40275-207",
+    "featureLength": false,
+    "stardateFrom": 45245.8,
+    "stardateTo": 45245.8,
+    "yearFrom": 2368,
+    "yearTo": 2368,
+    "usAirDate": "1991-11-11",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001437",
+    "title": "Interface",
+    "titleGerman": "Das Interface",
+    "titleItalian": "L'interfaccia",
+    "titleJapanese": "インターフェイス救出作戦",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001639",
+      "title": "TNG Season 7"
+    },
+    "seasonNumber": 7,
+    "episodeNumber": 3,
+    "productionSerialNumber": "40277-255",
+    "featureLength": false,
+    "stardateFrom": 47215.5,
+    "stardateTo": 47215.5,
+    "yearFrom": 2370,
+    "yearTo": 2370,
+    "usAirDate": "1993-10-04",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001411",
+    "title": "Relics",
+    "titleGerman": "Besuch von der alten Enterprise",
+    "titleItalian": null,
+    "titleJapanese": "エンタープライズの面影",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001638",
+      "title": "TNG Season 6"
+    },
+    "seasonNumber": 6,
+    "episodeNumber": 4,
+    "productionSerialNumber": "40276-230",
+    "featureLength": false,
+    "stardateFrom": 46125.3,
+    "stardateTo": 46125.3,
+    "yearFrom": 2369,
+    "yearTo": 2369,
+    "usAirDate": "1992-10-12",
+    "finalScriptDate": null
+  },
+  {
+    "uid": "EPMA0000001445",
+    "title": "Parallels",
+    "titleGerman": "Parallelen",
+    "titleItalian": null,
+    "titleJapanese": "無限のパラレル・ワールド",
+    "series": {
+      "uid": "SEMA0000062876",
+      "title": "Star Trek: The Next Generation"
+    },
+    "season": {
+      "uid": "SAMA0000001639",
+      "title": "TNG Season 7"
+    },
+    "seasonNumber": 7,
+    "episodeNumber": 11,
+    "productionSerialNumber": "40277-263",
+    "featureLength": false,
+    "stardateFrom": 47391.2,
+    "stardateTo": 47391.2,
+    "yearFrom": 2370,
+    "yearTo": 2370,
+    "usAirDate": "1993-11-29",
+    "finalScriptDate": null
+  }
+]
