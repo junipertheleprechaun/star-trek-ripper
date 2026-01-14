@@ -1,2 +1,5 @@
 .direnv
 test-episode.mkv
+rips
+output
+scripts/__pycache__

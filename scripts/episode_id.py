@@ -86,54 +86,25 @@ def extract_first_peak_of_color(
     return frames_at_peak
 
 
-def get_episode_info(title):
+def get_episode_info(filepath):
+    title_card = extract_first_peak_of_color(
+        filepath, target_rgb=(44, 102, 233), tolerance=20, chapter_start=2
+    )
+
+    allowed_chars = list(" ',.01ABCDEFGHIJLMNOPQRSTUVWYZabcdefghijklmnopqrstuvwxyzàé")
+    text = pytesseract.image_to_string(title_card[1])
+    filtered_text = "".join(
+        char for char in text.replace("\n", " ") if char in allowed_chars
+    ).strip()
+
     episodes: list = json.load(open("episodes.json"))
 
     best_match = max(
-        episodes, key=lambda e: SequenceMatcher(None, title, e["title"]).ratio()
+        episodes, key=lambda e: SequenceMatcher(None, filtered_text, e["title"]).ratio()
     )
-
-    confidence_thresh = float(sys.argv[2]) if len(sys.argv) > 2 else 0.8
-    if SequenceMatcher(None, title, best_match["title"]).ratio() < confidence_thresh:
-        raise LookupError("no episode found")
 
     return best_match
 
 
-# Example: Extract RGB(0, 255, 0) green with ±5 tolerance
-title_card = extract_first_peak_of_color(
-    sys.argv[1], target_rgb=(44, 102, 233), tolerance=20, chapter_start=2
-)
-
-"""
-cv2.imshow("captured base", title_card[0])
-cv2.imshow("captured extraction", title_card[1])
-cv2.waitKey(0)
-"""
-
-allowed_chars = list(" ',.01ABCDEFGHIJLMNOPQRSTUVWYZabcdefghijklmnopqrstuvwxyzàé")
-text = pytesseract.image_to_string(title_card[1])
-filtered_text = "".join(
-    char for char in text.replace("\n", " ") if char in allowed_chars
-).strip()
-try:
-    episode = get_episode_info(filtered_text)
-except:
-    print(f'failed to find episode info for: "{filtered_text}"')
-    quit()
-
-output_dir = f"Season {str(episode['seasonNumber'])}"
-output_file = f"Ep. {str(episode['episodeNumber']).rjust(2,'0')} - {episode['title']}"
-output_path = f"{output_dir}/{output_file}"
-
-
-print(output_path)
-
-"""
-plt.plot(data)
-plt.xlabel("Index")
-plt.ylabel("Value")
-plt.title("My Data")
-plt.grid(True)
-plt.show()
-"""
+if __name__ == "__main__":
+    print(get_episode_info(sys.argv[1]))
