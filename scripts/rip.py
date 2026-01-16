@@ -64,12 +64,12 @@ def parse_titles(output: str, disc_info) -> Dict[int, Dict[str, Any]]:
 
 def parse_disc_info(output: str):
     # Pattern to match CINFO lines: CINFO:attr_id,code,"value"
-    title_match = re.search(r'^CINFO:2,0,"(.*)"', output, re.MULTILINE)
+    title_match = re.search(r'^CINFO:32,0,"(.*)"', output, re.MULTILINE)
     if title_match == None:
         raise LookupError("no disc title found")
     disc_info = re.fullmatch(r"STAR TREK TNG S(\d+) D(\d+)", title_match[1])
     if disc_info == None:
-        raise ValueError("disc title didn't match pattern")
+        raise ValueError(f"disc title ({title_match[1]}) didn't match pattern")
 
     return {
         "disc_title": title_match[1],
@@ -92,11 +92,20 @@ def process_rip(
 ):
     print(f"Processing rip at {rip_path}")
     episode_info = get_episode_info(encoded_path)
+    print(f"episode info for {rip_path}:\n{json.dumps(episode_info, indent=4)}")
     output_title = f"Star Trek TNG - S{str(episode_info['seasonNumber']).rjust(2,'0')} E{str(episode_info['episodeNumber']).rjust(2,'0')} - {episode_info['title']}"
     output_path_base = (
         f"output/Season {str(episode_info['seasonNumber']).rjust(2,'0')}/{output_title}"
     )
     os.makedirs(os.path.dirname(output_path_base), exist_ok=True)
+    print(f"outputting {rip_path} to {output_path_base}")
+
+    if (
+        os.path.exists(f"{output_path_base}.log")
+        or os.path.exists(f"{output_path_base}.mkv")
+        or os.path.exists(f"{output_path_base}.meta.json")
+    ):
+        raise Exception(f"output exists at {output_path_base}, erroring as a safety")
 
     os.rename(f"{rip_path}.log", f"{output_path_base}.log")
     os.rename(encoded_path, f"{output_path_base}.mkv")
