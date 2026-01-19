@@ -18,6 +18,7 @@
     devShells.${system}.default = pkgs.mkShell {
       buildInputs = with pkgs; [
         makemkv
+        mkvtoolnix
         ffmpeg-full
         (python3.withPackages (python-pkgs:
           with python-pkgs; [
