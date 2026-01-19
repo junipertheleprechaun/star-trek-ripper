@@ -67,7 +67,9 @@ def parse_disc_info(output: str):
     title_match = re.search(r'^CINFO:32,0,"(.*)"', output, re.MULTILINE)
     if title_match == None:
         raise LookupError("no disc title found")
-    disc_info = re.fullmatch(r"STAR TREK TNG S(\d+) D(\d+)", title_match[1])
+    disc_info = re.fullmatch(
+        r"STAR TREK TNG S(?:EASON )?(\d+) D(?:ISC )?(\d+)", title_match[1]
+    )
     if disc_info == None:
         raise ValueError(f"disc title ({title_match[1]}) didn't match pattern")
 

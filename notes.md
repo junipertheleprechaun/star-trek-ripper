@@ -9,3 +9,5 @@ That gives (to my eyes) indistinguishable quality, and compresses to 28% of the 
 a list of allowed characters for OCR was compiled with: `cat episodes.json | jq -r '[.[].title] | add | split("") | unique | sort | join("")'`
 
 in season two, they changed the font color for titles, so I had claude refactor some stuff to allow checking for multiple target colors
+
+Some episodes failed OCR for various reasons, so I just named them manually. There weren't that many, so far only 3 in season 2.

@@ -99,7 +99,7 @@ def extract_first_peak_of_color(
     frames_at_peak = [np.zeros((960, 540)), np.zeros((960, 540))]
     peak = 0
     has_peaked = False
-    peak_min = 1000
+    peak_min = 2500
     white_counts = []
     video = cv2.VideoCapture(video_path)
 
@@ -120,6 +120,7 @@ def extract_first_peak_of_color(
         color_ranges.append((lower_bound, upper_bound))
 
     frame_count = 0
+    levels = []
     while True:
         ret, frame = video.read()
         if not ret:
@@ -128,6 +129,7 @@ def extract_first_peak_of_color(
         # Extract all target colors
         extracted = extract_color(frame, color_ranges)
         white_count = cv2.countNonZero(extracted)
+        levels.append(white_count)
         white_counts.append(white_count)
         frame_count += 1
 
@@ -156,13 +158,14 @@ def get_episode_info(filepath, display=False):
     title_card = extract_first_peak_of_color(
         filepath,
         target_rgb=font_colors,  # (44, 102, 233),
-        tolerance=20,
+        tolerance=10,
         chapter_start=2,
         display=display,
     )
 
-    cv2.imshow("title card", title_card[1])
-    cv2.waitKey(0)
+    if display:
+        cv2.imshow("title card", title_card[1])
+        cv2.waitKey(0)
 
     allowed_chars = list(" ',.01ABCDEFGHIJLMNOPQRSTUVWYZabcdefghijklmnopqrstuvwxyzàé")
     text = pytesseract.image_to_string(title_card[1])
@@ -180,7 +183,7 @@ def get_episode_info(filepath, display=False):
 
     if best_match[1] < 0.8:
         raise LookupError(
-            f"title didn't meet confidence threshold. {filtered_text} -> {best_match[0]['title']}"
+            f"title didn't meet confidence threshold. |{text}| -> |{filtered_text}| -> {best_match[0]['title']}"
         )
     return best_match[0]
 
